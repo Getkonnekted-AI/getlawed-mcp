@@ -14,9 +14,9 @@ This repository holds the public listing files for the server (`server.json`, cl
 
 Official copies only — South African courts, gov.za, the Government Printer, provincial gazettes, municipalities and regulators:
 
-- about 20,000 judgments (Constitutional Court, Supreme Court of Appeal, High Courts, Labour, Land and Tax courts, tribunals)
-- over 2,100 Acts, split into sections — **over 250 in their current wording, with amendments applied section by section** (over 18,000 amendments tracked across 860+ Acts)
-- regulations, rules and codes; about 2,500 municipal by-laws and land use schemes; Bills; over 44,000 Government Gazette notices
+- over 25,000 judgments (Constitutional Court, Supreme Court of Appeal, High Courts, Labour, Land and Tax courts, tribunals)
+- over 2,300 Acts, split into sections — **over 250 in their current wording, with amendments applied section by section** (over 18,000 amendments tracked across 860+ Acts)
+- regulations, rules and codes; about 2,600 municipal by-laws and land use schemes; Bills; over 66,000 Government Gazette notices
 
 Live figures: https://getlawed.co.za/law/developers/
 
